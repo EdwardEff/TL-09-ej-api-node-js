@@ -1,6 +1,7 @@
 import {expect, test} from "@playwright/test";
 import StatusCodes from "http-status-codes"
 
+
 let baseURLWithEndpoint: string = 'http://localhost:3000/users';
 
 test.describe('User management API with no users', () => {
